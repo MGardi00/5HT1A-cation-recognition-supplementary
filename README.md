@@ -1,6 +1,6 @@
-# 5HT1A-cation-regulation-supplementary
+# 5HT1A-cation-recognition-supplementary
 
-Official data repository for *"Cation-Mediated Regulation of the Conformational Landscape Underlying Constitutive Activity in the Human 5-HT1A Receptor"* (Gardi, Massaccesi, Galeazzi).
+Official data repository for *"State-Dependent Cation Recognition and Conformational Dynamics of the Human 5-HT1A Receptor"* (Gardi, Massaccesi, Galeazzi).
 
 Contains GROMACS run input files (`.tpr`) and final simulation structures (`.gro`) for all active- and inactive-state systems and replicas, alongside trajectory analysis and interaction energy profiles (`.xvg`) for the most representative systems.
 
